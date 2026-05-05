@@ -1,0 +1,29 @@
+# Secrets and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets.yml
+secrets.yaml
+*.env
+.env*
+credentials*
+passwords*
+
+# pfSense / OPNsense exports
+# These can contain hashed passwords and full network configs
+# Export selectively and scrub before committing
+*.xml.bak
+
+# Security Onion
+# Avoid committing local sensor configs with IP details
+local.rules
+
+# General
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
